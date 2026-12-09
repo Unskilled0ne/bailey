@@ -1,3 +1,5 @@
+> **Moved.** This guard is now `bailey` in [appsec-gates](https://github.com/Unskilled0ne/appsec-gates), alongside the other application-security guards and an AST scanner. This repository is archived.
+
 # bailey
 
 **A file server that proves — in CI — path traversal escapes a naive root and is confined by the safe one.**
